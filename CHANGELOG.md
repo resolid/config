@@ -1,5 +1,11 @@
 # @resolid/config
 
+## 7.0.0
+
+### Major Changes
+
+- [`35e0bec`](https://github.com/resolid/config/commit/35e0bec2b178c091f43d464340ce30b996648d0e) - feat: update typescript to 7.1 and use tsrs
+
 ## 6.3.14
 
 ### Patch Changes
